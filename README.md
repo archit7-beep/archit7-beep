@@ -96,7 +96,11 @@
 ## Contribution Activity
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/skin-activity?username=archit7-beep&skin=pcb-solder-mask&mode=light&pv=d1dBmxQyeb3p5KvV" width="100%" alt="GitHub Contribution Activity" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=archit7-beep&background=0B1F17&border=E5B84B&stroke=1E4A38&ring=E5B84B&fire=34D399&currStreakNum=F2F7F4&sideNums=F2F7F4&currStreakLabel=34D399&sideLabels=B6D4C5&dates=76A38E" />
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=archit7-beep&background=FAF9F5&border=1C4F38&stroke=1C4F38&ring=B87D14&fire=B87D14&currStreakNum=16211B&sideNums=16211B&currStreakLabel=1C6B4A&sideLabels=3D4F45&dates=67786E" />
+    <img src="https://streak-stats.demolab.com?user=archit7-beep&background=FAF9F5&border=1C4F38&stroke=1C4F38&ring=B87D14&fire=B87D14&currStreakNum=16211B&sideNums=16211B&currStreakLabel=1C6B4A&sideLabels=3D4F45&dates=67786E" alt="GitHub Contribution Streak" />
+  </picture>
 </p>
 
 ---
@@ -104,21 +108,7 @@
 ## Connect With Me
 
 <p align="center">
-  <a href="mailto:architsali07@gmail.com" title="Email: architsali07@gmail.com">
-    <img src="https://api.iconify.design/tabler/mail.svg?color=%231C4F38" width="32" height="32" alt="Email" />
-  </a>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/archit-sali" title="LinkedIn: archit-sali">
-    <img src="https://api.iconify.design/tabler/brand-linkedin.svg?color=%231C4F38" width="32" height="32" alt="LinkedIn" />
-  </a>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://leetcode.com/u/archit_777/" title="LeetCode: archit_777">
-    <img src="https://api.iconify.design/tabler/brand-leetcode.svg?color=%23B87D14" width="32" height="32" alt="LeetCode" />
-  </a>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://github.com/archit7-beep" title="GitHub: @archit7-beep">
-    <img src="https://api.iconify.design/tabler/brand-github.svg?color=%2316211B" width="32" height="32" alt="GitHub" />
-  </a>
+  <a href="mailto:architsali07@gmail.com" title="Email: architsali07@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/tabler/mail.svg?color=%2334D399" /><source media="(prefers-color-scheme: light)" srcset="https://api.iconify.design/tabler/mail.svg?color=%231C4F38" /><img src="https://api.iconify.design/tabler/mail.svg?color=%231C4F38" width="32" height="32" alt="Email" /></picture></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://www.linkedin.com/in/archit-sali" title="LinkedIn: archit-sali"><picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/tabler/brand-linkedin.svg?color=%2334D399" /><source media="(prefers-color-scheme: light)" srcset="https://api.iconify.design/tabler/brand-linkedin.svg?color=%231C4F38" /><img src="https://api.iconify.design/tabler/brand-linkedin.svg?color=%231C4F38" width="32" height="32" alt="LinkedIn" /></picture></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://leetcode.com/u/archit_777/" title="LeetCode: archit_777"><picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/tabler/brand-leetcode.svg?color=%23E5B84B" /><source media="(prefers-color-scheme: light)" srcset="https://api.iconify.design/tabler/brand-leetcode.svg?color=%23B87D14" /><img src="https://api.iconify.design/tabler/brand-leetcode.svg?color=%23B87D14" width="32" height="32" alt="LeetCode" /></picture></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/archit7-beep" title="GitHub: @archit7-beep"><picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/tabler/brand-github.svg?color=%23F2F7F4" /><source media="(prefers-color-scheme: light)" srcset="https://api.iconify.design/tabler/brand-github.svg?color=%2316211B" /><img src="https://api.iconify.design/tabler/brand-github.svg?color=%2316211B" width="32" height="32" alt="GitHub" /></picture></a>
 </p>
 
 ---
