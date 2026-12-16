@@ -96,11 +96,9 @@
 ## Contribution Activity
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=archit7-beep&background=0B1F17&border=E5B84B&stroke=1E4A38&ring=E5B84B&fire=34D399&currStreakNum=F2F7F4&sideNums=F2F7F4&currStreakLabel=34D399&sideLabels=B6D4C5&dates=76A38E" />
-    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=archit7-beep&background=FAF9F5&border=1C4F38&stroke=1C4F38&ring=B87D14&fire=B87D14&currStreakNum=16211B&sideNums=16211B&currStreakLabel=1C6B4A&sideLabels=3D4F45&dates=67786E" />
-    <img src="https://streak-stats.demolab.com?user=archit7-beep&background=FAF9F5&border=1C4F38&stroke=1C4F38&ring=B87D14&fire=B87D14&currStreakNum=16211B&sideNums=16211B&currStreakLabel=1C6B4A&sideLabels=3D4F45&dates=67786E" alt="GitHub Contribution Streak" />
-  </picture>
+  <a href="https://github.com/archit7-beep">
+    <img src="./activity.svg" width="100%" alt="Space Shooter Contribution Activity for @archit7-beep" />
+  </a>
 </p>
 
 ---
