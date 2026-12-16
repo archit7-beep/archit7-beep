@@ -1,50 +1,66 @@
-<h1 align="center">Hey 👋 I'm Archit Sali</h1>
-<h3 align="center">⚡ AI/ML Backend Developer in Progress | Engineering Student from India 🇮🇳</h3>
+<p align="center">
+  <a href="https://github.com/archit7-beep">
+    <img src="./banner.svg" alt="Archit Sali — @archit7-beep" width="100%" />
+  </a>
+</p>
+
+<h4 align="center">AI/ML &amp; Backend Systems Developer | Engineering Student from India</h4>
 
 <p align="center">
-🎓 B.E. in Artificial Intelligence & Machine Learning <br>
-🏫 Modern College of Engineering, Pune <br>
-🚀 Building Intelligent & Scalable Backend Systems
+  B.E. in Artificial Intelligence &amp; Machine Learning<br>
+  Modern College of Engineering, Pune<br>
+  Building Intelligent &amp; Scalable Backend Systems
 </p>
 
 ---
 
-## 🧠 About Me
+## About Me
 
-- 🎯 Aspiring **AI/ML Backend Developer**
-- 🔥 Interested in Backend Architecture, APIs & Automation
-- 🌱 Currently learning **Advanced Backend + Databases**
-- 💡 Love building real-world problem solving systems
-- ⚙️ Exploring scalable systems with AI integration
-
----
-
-## 🚀 Featured Projects
-
-### 🔹 Auto RSVP for Meetup
-> An automation system that automatically RSVPs to Meetup events based on user preferences.
-
-🔗 GitHub:  
-https://github.com/archit7-beep/auto-rvsp
-
-**Tech:** Python, APIs, Automation
+- Aspiring **AI/ML &amp; Backend Systems Developer** focused on production-ready engineering
+- Designing clean **Backend Architectures, REST APIs &amp; Automation Pipelines**
+- Exploring **Databases, Distributed Systems &amp; Applied Machine Learning**
+- Committed to shipping practical software that solves real-world problems
 
 ---
 
-### 🔹 Parkease – Smart Parking Backend System
-> Backend system for automatic parking slot tracking & payment management.
+## Featured Projects
 
-🔗 GitHub:  
-https://github.com/archit7-beep/parkease-backend
+### PackWise
+> AI-assisted Legal Metrology inspection platform for packaged commodities and e-commerce listings.
 
-**Tech:** Node.js (Learning), Firebase
+- **GitHub:** https://github.com/archit7-beep/PackWise
+- **Tech:** Python, FastAPI, OCR, SQL, Computer Vision
 
 ---
 
-## 📚 Relevant Coursework
+### Satyapraman
+> Forensic field drug colorimetry and tamper-evident chain-of-custody suite with CIE L*a*b* kinetic analysis and StrongBox ECDSA sealing.
+
+- **GitHub:** https://github.com/archit7-beep/Satyapraman
+- **Tech:** Python, Android, OpenCV, ECDSA
+
+---
+
+### The-Ledgers-Sumer
+> AI-powered fintech dashboard that automatically extracts and digitizes invoice data using Groq (Llama 3 Vision).
+
+- **GitHub:** https://github.com/archit7-beep/The-Ledgers-Sumer
+- **Tech:** Python, Groq Vision AI, Fintech
+
+---
+
+### Parkease
+> Smart parking check-in, automatic slot tracking, and prepaid wallet backend system.
+
+- **GitHub:** https://github.com/archit7-beep/Parkease
+- **Tech:** Python, Flask, Firebase, Stripe
+
+---
+
+## Relevant Coursework
 
 - Database Management Systems (DBMS)
-- API Development & Integration (Learning)
+- API Development &amp; Integration
 - Artificial Intelligence Fundamentals
 - Machine Learning Basics
 - Mathematics for AI/ML
@@ -52,42 +68,59 @@ https://github.com/archit7-beep/parkease-backend
 
 ---
 
-## 🛠 Tech Stack
+## Tech Stack
 
-### 💻 Programming
-![C](https://img.shields.io/badge/C-0f172a?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-1e293b?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-111827?style=for-the-badge&logo=python&logoColor=yellow)
-![Java](https://img.shields.io/badge/Java-0f172a?style=for-the-badge&logo=openjdk&logoColor=orange)
+### Programming
+![Python](https://img.shields.io/badge/Python-1C4F38?style=for-the-badge&logo=python&logoColor=F5F5F2)
+![C++](https://img.shields.io/badge/C++-16211B?style=for-the-badge&logo=cplusplus&logoColor=F5F5F2)
+![C](https://img.shields.io/badge/C-1C6B4A?style=for-the-badge&logo=c&logoColor=F5F5F2)
+![TypeScript](https://img.shields.io/badge/TypeScript-1C4F38?style=for-the-badge&logo=typescript&logoColor=F5F5F2)
+![Java](https://img.shields.io/badge/Java-16211B?style=for-the-badge&logo=openjdk&logoColor=D49B1A)
+
+### Backend &amp; Databases
+![FastAPI](https://img.shields.io/badge/FastAPI-1C6B4A?style=for-the-badge&logo=fastapi&logoColor=F5F5F2)
+![Node.js](https://img.shields.io/badge/Node.js-1C4F38?style=for-the-badge&logo=nodedotjs&logoColor=F5F5F2)
+![SQL](https://img.shields.io/badge/SQL-16211B?style=for-the-badge&logo=sqlite&logoColor=F5F5F2)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-B87D14?style=for-the-badge&logo=sqlalchemy&logoColor=F5F5F2)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1C4F38?style=for-the-badge&logo=postgresql&logoColor=F5F5F2)
+
+### AI / ML &amp; Data
+![NumPy](https://img.shields.io/badge/NumPy-16211B?style=for-the-badge&logo=numpy&logoColor=F5F5F2)
+![Pandas](https://img.shields.io/badge/Pandas-1C4F38?style=for-the-badge&logo=pandas&logoColor=F5F5F2)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-1C6B4A?style=for-the-badge&logo=plotly&logoColor=F5F5F2)
+![PyTorch](https://img.shields.io/badge/PyTorch-B87D14?style=for-the-badge&logo=pytorch&logoColor=F5F5F2)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-16211B?style=for-the-badge&logo=tensorflow&logoColor=D49B1A)
 
 ---
 
-### ⚙️ Backend & Database
-![Node.js](https://img.shields.io/badge/Node.js-111827?style=for-the-badge&logo=nodedotjs&logoColor=green)
-![Firebase](https://img.shields.io/badge/Firebase-1e293b?style=for-the-badge&logo=firebase&logoColor=yellow)
-
----
-
-### 🤖 AI / Data
-![NumPy](https://img.shields.io/badge/NumPy-0f172a?style=for-the-badge&logo=numpy&logoColor=blue)
-![Pandas](https://img.shields.io/badge/Pandas-111827?style=for-the-badge&logo=pandas&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-1e293b?style=for-the-badge&logo=plotly&logoColor=orange)
-
----
-
-## 🔥 Contribution Streak
+## Contribution Activity
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=archit7-beep&theme=tokyonight&hide_border=true&background=0d1117" />
+  <img src="https://www.gitskins.com/api/section/skin-activity?username=archit7-beep&skin=pcb-solder-mask&mode=light&pv=d1dBmxQyeb3p5KvV" width="100%" alt="GitHub Contribution Activity" />
 </p>
 
 ---
 
-## 📫 Connect With Me
+## Connect With Me
 
-📧 Email: architsali07@gmail.com  
-🔗 LinkedIn: https://www.linkedin.com/in/archit-sali  
+<p align="center">
+  <a href="mailto:architsali07@gmail.com" title="Email: architsali07@gmail.com">
+    <img src="https://api.iconify.design/tabler/mail.svg?color=%231C4F38" width="32" height="32" alt="Email" />
+  </a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/archit-sali" title="LinkedIn: archit-sali">
+    <img src="https://api.iconify.design/tabler/brand-linkedin.svg?color=%231C4F38" width="32" height="32" alt="LinkedIn" />
+  </a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://leetcode.com/u/archit_777/" title="LeetCode: archit_777">
+    <img src="https://api.iconify.design/tabler/brand-leetcode.svg?color=%23B87D14" width="32" height="32" alt="LeetCode" />
+  </a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/archit7-beep" title="GitHub: @archit7-beep">
+    <img src="https://api.iconify.design/tabler/brand-github.svg?color=%2316211B" width="32" height="32" alt="GitHub" />
+  </a>
+</p>
 
 ---
 
-<h3 align="center">⚡ Building Today to Lead Tomorrow ⚡</h3>
+<h4 align="center"><em>Code with intent. Architect for scale.</em></h4>
