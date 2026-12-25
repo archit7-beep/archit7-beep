@@ -95,6 +95,6 @@
     <rect width="204" height="46" rx="5" fill="#FFFFFF" stroke="#4D6B53" stroke-width="1"/>
     <circle cx="14" cy="14" r="3" fill="#B87D14"/>
     <text x="23" y="17" class="mono" font-size="9" font-weight="600" letter-spacing="0.5" fill="#67786E">PIN 04 &#183; STARS</text>
-    <text x="12" y="37" class="mono" font-size="16" font-weight="800" fill="#16211B">3</text>
+    <text x="12" y="37" class="mono" font-size="16" font-weight="800" fill="#16211B">4</text>
   </g>
 </svg>
